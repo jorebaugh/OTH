@@ -1,1 +1,1 @@
-2026-12-11T06:41+00:00  PARSE FAILED: found 0 players in 203 chars. Start: '<html><head><link rel="icon" href="data:;"><meta http-equiv="refresh" content="0;/.well-known/sgcaptcha/?r=%2FGolfBunchTargets_files%2Fsheet001.htm&y=ipc:3.41.210.68:1796971116.462"></meta></head></html>'
+2026-12-12T03:27+00:00  PARSE FAILED: found 0 players in 204 chars. Start: '<html><head><link rel="icon" href="data:;"><meta http-equiv="refresh" content="0;/.well-known/sgcaptcha/?r=%2FGolfBunchTargets_files%2Fsheet001.htm&y=ipr:3.41.210.120:1797045846.778"></meta></head></html>'
