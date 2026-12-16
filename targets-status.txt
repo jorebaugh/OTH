@@ -1,1 +1,1 @@
-2026-12-16T06:37+00:00  PARSE FAILED: found 0 players in 206 chars. Start: '<html><head><link rel="icon" href="data:;"><meta http-equiv="refresh" content="0;/.well-known/sgcaptcha/?r=%2FGolfBunchTargets_files%2Fsheet001.htm&y=ipc:54.211.170.155:1797402842.305"></meta></head></html>'
+2026-12-16T19:53+00:00  OK: wrote 36 players
